@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Новая заявка</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/orders.css" />
+    <link rel="stylesheet" href="./styles/new-order.css" />
+  </head>
+
+  <body>
+    <header>
+      <img
+        id="arena-desk-logo"
+        src="./assets/images/arena-desk-logo.png"
+        alt="arena desk logo"
+      />
+      <span class="department">ОКСиЭ</span>
+      <span class="worker">
+        <a href="./login.html"> Савик И.И. </a>
+      </span>
+    </header>
+    <main>
+      <section class="choice-section">
+        <a href="./orders.html">
+          <button>Заявки отдела</button>
+        </a>
+        <a href="./orders.html">
+          <button>Мои заявки</button>
+        </a>
+        <button class="active-button">Подать заявку</button>
+      </section>
+
+      <form action="">
+        <select name="department" id="">
+          <option value="ОКСиЭ">ОКСиЭ</option>
+          <option value="ЭСКИВ">ЭСКИВ</option>
+          <option value="АСУТС">АСУИТС</option>
+        </select>
+        <input
+          class="text-field"
+          type="text"
+          placeholder="Какая проблема у вас возникла?"
+        />
+        <input
+          class="text-field"
+          type="text"
+          placeholder="Опишите проблему подробнее"
+        />
+        <select name="priority" id="">
+          <option value="critical">Срочно</option>
+          <option value="medium">Средний</option>
+          <option value="low">Низкий</option>
+        </select>
+        <input type="file" name="" id="" multiple />
+        <div class="action-buttons">
+          <button type="reset">Очистить</button>
+          <button type="submit">Отправить</button>
+        </div>
+      </form>
+    </main>
+    <footer>
+      <span class="copyright"> &copy; Zifirina </span>
+    </footer>
+  </body>
+</html>

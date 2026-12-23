@@ -1,0 +1,221 @@
+/* ── Карточка ─────────────────────────────── */
+
+.modal {
+  /* Для вкл-откл окошка на 2 строчки поочередно [Ctrl + /] */
+  /* display: none; */
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.ticket-card {
+  overflow: hidden;
+
+  width: 780px;
+
+  display: flex;
+  flex-direction: column;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 14px;
+  background-color: #ffffff;
+}
+
+/* ── Верхняя часть ────────────────────────── */
+.card-top {
+  width: 100%;
+
+  padding: 20px 28px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-bottom: 1px solid #e3e8ef;
+  background-color: #f8fafc;
+}
+
+.top-left {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.order-number {
+  font-size: 15px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.ticket-created {
+  font-size: 12px;
+  word-wrap: break-word;
+  color: #6b7280;
+}
+
+.top-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.status {
+  padding: 6px 14px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  border-radius: 20px;
+  background: #f6ffed;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+
+  border-radius: 4px;
+  background: #52c41a;
+}
+
+.status-text {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #389e0d;
+}
+
+.completed-time {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+/* ── Средняя часть ────────────────────────── */
+.card-middle {
+  padding: 28px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  border-top: 3px solid #2f54eb;
+  border-bottom: 3px solid #2f54eb;
+  background: #ffffff;
+}
+
+.middle-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.ticket-title {
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: bold;
+  color: #111827;
+}
+
+.urgency {
+  padding: 5px 12px;
+
+  display: flex;
+
+  border-radius: 6px;
+
+  background: #fff1f0;
+
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #cf1322;
+}
+
+.ticket-description {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 23px;
+  color: #374151;
+}
+
+/* ── Фото-заменители ──────────────────────── */
+.photos {
+  display: flex;
+  gap: 10px;
+}
+
+.photo-placeholder {
+  width: 96px;
+  height: 96px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #f0f2f5;
+}
+
+.photo-caption {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.photo-icon {
+  width: 26px;
+  height: 26px;
+}
+
+/* ── Нижняя часть ─────────────────────────── */
+.card-bottom {
+  padding: 20px 28px;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+
+  background: #f8fafc;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-label {
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #9ca3af;
+}
+
+.contact-value {
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 22px;
+  color: #1f2937;
+}
+
+.contact-sub {
+  font-size: 11px;
+  color: #6b7280;
+}

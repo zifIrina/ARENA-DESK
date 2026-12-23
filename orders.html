@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Заявки</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/orders.css" />
+    <link rel="stylesheet" href="./styles/modal-order.css" />
+  </head>
+  <body>
+    <header>
+      <img
+        id="arena-desk-logo"
+        src="./assets/images/arena-desk-logo.png"
+        alt="arena desk logo"
+      />
+      <span class="department">ОКСиЭ</span>
+      <span class="worker">
+        <a href="./login.html"> Савик И.И. </a>
+      </span>
+    </header>
+
+    <main>
+      <section class="choice-section">
+        <button>Заявки отдела</button>
+        <button class="active-button">Мои заявки</button>
+        <a href="./new-order.html">
+          <button>Подать заявку</button>
+        </a>
+      </section>
+
+      <section class="orders-status-section">
+        <div class="order-list" id="pending">
+          <h2 class="order-list-name">Ожидают</h2>
+          <div class="orders">
+            <div class="order-card">
+              <div class="top-info">
+                <span class="order-number">№ 12345</span>
+                <div class="created-at">
+                  <img
+                    class="clock-icon"
+                    src="./assets/images/clock.svg"
+                    alt="clock icon"
+                  />
+                  <span class="created-at-time">2ч</span>
+                </div>
+                <span class="priority-label">срочно</span>
+              </div>
+
+              <h3 class="order-name">
+                Не открывается корпоративная почта после обновления…
+              </h3>
+
+              <div class="client-info">
+                <img src="./assets/images/person.svg" alt="person icon" />
+                <span class="client-name">Иванов И.И.</span>
+                <span class="client-location">Велодром 240Б</span>
+              </div>
+
+              <div class="worker-info">
+                <div class="worker-block">
+                  <div class="worker-icon">П</div>
+                  <span class="worker-name">Петров А.С.</span>
+                </div>
+                <div class="attachment-block">
+                  <img src="./assets/images/clip.svg" alt="paper clip icon" />
+                  <span class="attachment-number">3</span>
+                </div>
+              </div>
+            </div>
+            <div class="order-card">
+              <div class="top-info">
+                <span class="order-number">№ 12345</span>
+                <div class="created-at">
+                  <img
+                    class="clock-icon"
+                    src="./assets/images/clock.svg"
+                    alt="clock icon"
+                  />
+                  <span class="created-at-time">2ч</span>
+                </div>
+                <span class="priority-label">срочно</span>
+              </div>
+
+              <h3 class="order-name">
+                Не открывается корпоративная почта после обновления…
+              </h3>
+
+              <div class="client-info">
+                <img src="./assets/images/person.svg" alt="person icon" />
+                <span class="client-name">Иванов И.И.</span>
+                <span class="client-location">Велодром 240Б</span>
+              </div>
+
+              <div class="worker-info">
+                <div class="worker-block">
+                  <div class="worker-icon">П</div>
+                  <span class="worker-name">Петров А.С.</span>
+                </div>
+                <div class="attachment-block">
+                  <img src="./assets/images/clip.svg" alt="paper clip icon" />
+                  <span class="attachment-number">3</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-list" id="in-work">
+          <h2 class="order-list-name">В работе</h2>
+          <div class="orders">
+            <div class="order-card">
+              <div class="top-info">
+                <span class="order-number">№ 12345</span>
+                <div class="created-at">
+                  <img
+                    class="clock-icon"
+                    src="./assets/images/clock.svg"
+                    alt="clock icon"
+                  />
+                  <span class="created-at-time">2ч</span>
+                </div>
+                <span class="priority-label">срочно</span>
+              </div>
+
+              <h3 class="order-name">
+                Не открывается корпоративная почта после обновления…
+              </h3>
+
+              <div class="client-info">
+                <img src="./assets/images/person.svg" alt="person icon" />
+                <span class="client-name">Иванов И.И.</span>
+                <span class="client-location">Велодром 240Б</span>
+              </div>
+
+              <div class="worker-info">
+                <div class="worker-block">
+                  <div class="worker-icon">П</div>
+                  <span class="worker-name">Петров А.С.</span>
+                </div>
+                <div class="attachment-block">
+                  <img src="./assets/images/clip.svg" alt="paper clip icon" />
+                  <span class="attachment-number">3</span>
+                </div>
+              </div>
+            </div>
+            <div class="order-card">
+              <div class="top-info">
+                <span class="order-number">№ 12345</span>
+                <div class="created-at">
+                  <img
+                    class="clock-icon"
+                    src="./assets/images/clock.svg"
+                    alt="clock icon"
+                  />
+                  <span class="created-at-time">2ч</span>
+                </div>
+                <span class="priority-label">срочно</span>
+              </div>
+
+              <h3 class="order-name">
+                Не открывается корпоративная почта после обновления…
+              </h3>
+
+              <div class="client-info">
+                <img src="./assets/images/person.svg" alt="person icon" />
+                <span class="client-name">Иванов И.И.</span>
+                <span class="client-location">Велодром 240Б</span>
+              </div>
+
+              <div class="worker-info">
+                <div class="worker-block">
+                  <div class="worker-icon">П</div>
+                  <span class="worker-name">Петров А.С.</span>
+                </div>
+                <div class="attachment-block">
+                  <img src="./assets/images/clip.svg" alt="paper clip icon" />
+                  <span class="attachment-number">3</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-list" id="approving">
+          <h2 class="order-list-name">Проверка</h2>
+          <div class="orders">
+            <div class="order-card">
+              <div class="top-info">
+                <span class="order-number">№ 12345</span>
+                <div class="created-at">
+                  <img
+                    class="clock-icon"
+                    src="./assets/images/clock.svg"
+                    alt="clock icon"
+                  />
+                  <span class="created-at-time">2ч</span>
+                </div>
+                <span class="priority-label">срочно</span>
+              </div>
+
+              <h3 class="order-name">
+                Не открывается корпоративная почта после обновления…
+              </h3>
+
+              <div class="client-info">
+                <img src="./assets/images/person.svg" alt="person icon" />
+                <span class="client-name">Иванов И.И.</span>
+                <span class="client-location">Велодром 240Б</span>
+              </div>
+
+              <div class="worker-info">
+                <div class="worker-block">
+                  <div class="worker-icon">П</div>
+                  <span class="worker-name">Петров А.С.</span>
+                </div>
+                <div class="attachment-block">
+                  <img src="./assets/images/clip.svg" alt="paper clip icon" />
+                  <span class="attachment-number">3</span>
+                </div>
+              </div>
+            </div>
+            <div class="order-card">
+              <div class="top-info">
+                <span class="order-number">№ 12345</span>
+                <div class="created-at">
+                  <img
+                    class="clock-icon"
+                    src="./assets/images/clock.svg"
+                    alt="clock icon"
+                  />
+                  <span class="created-at-time">2ч</span>
+                </div>
+                <span class="priority-label">срочно</span>
+              </div>
+
+              <h3 class="order-name">
+                Не открывается корпоративная почта после обновления…
+              </h3>
+
+              <div class="client-info">
+                <img src="./assets/images/person.svg" alt="person icon" />
+                <span class="client-name">Иванов И.И.</span>
+                <span class="client-location">Велодром 240Б</span>
+              </div>
+
+              <div class="worker-info">
+                <div class="worker-block">
+                  <div class="worker-icon">П</div>
+                  <span class="worker-name">Петров А.С.</span>
+                </div>
+                <div class="attachment-block">
+                  <img src="./assets/images/clip.svg" alt="paper clip icon" />
+                  <span class="attachment-number">3</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-list" id="done">
+          <h2 class="order-list-name">Выполнены</h2>
+          <div class="orders">
+            <div class="order-card">
+              <div class="top-info">
+                <span class="order-number">№ 12345</span>
+                <div class="created-at">
+                  <img
+                    class="clock-icon"
+                    src="./assets/images/clock.svg"
+                    alt="clock icon"
+                  />
+                  <span class="created-at-time">2ч</span>
+                </div>
+                <span class="priority-label">срочно</span>
+              </div>
+
+              <h3 class="order-name">
+                Не открывается корпоративная почта после обновления…
+              </h3>
+
+              <div class="client-info">
+                <img src="./assets/images/person.svg" alt="person icon" />
+                <span class="client-name">Иванов И.И.</span>
+                <span class="client-location">Велодром 240Б</span>
+              </div>
+
+              <div class="worker-info">
+                <div class="worker-block">
+                  <div class="worker-icon">П</div>
+                  <span class="worker-name">Петров А.С.</span>
+                </div>
+                <div class="attachment-block">
+                  <img src="./assets/images/clip.svg" alt="paper clip icon" />
+                  <span class="attachment-number">3</span>
+                </div>
+              </div>
+            </div>
+            <div class="order-card">
+              <div class="top-info">
+                <span class="order-number">№ 12345</span>
+                <div class="created-at">
+                  <img
+                    class="clock-icon"
+                    src="./assets/images/clock.svg"
+                    alt="clock icon"
+                  />
+                  <span class="created-at-time">2ч</span>
+                </div>
+                <span class="priority-label">срочно</span>
+              </div>
+
+              <h3 class="order-name">
+                Не открывается корпоративная почта после обновления…
+              </h3>
+
+              <div class="client-info">
+                <img src="./assets/images/person.svg" alt="person icon" />
+                <span class="client-name">Иванов И.И.</span>
+                <span class="client-location">Велодром 240Б</span>
+              </div>
+
+              <div class="worker-info">
+                <div class="worker-block">
+                  <div class="worker-icon">П</div>
+                  <span class="worker-name">Петров А.С.</span>
+                </div>
+                <div class="attachment-block">
+                  <img src="./assets/images/clip.svg" alt="paper clip icon" />
+                  <span class="attachment-number">3</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span class="copyright"> &copy; Zifirina </span>
+    </footer>
+
+    <div class="modal">
+      <div class="ticket-card">
+        <!-- Верхняя часть -->
+        <div class="card-top">
+          <div class="top-left">
+            <span class="order-number">Заявка № 1024</span>
+            <span class="ticket-created">Создана: 12.05.2025 · 09:14</span>
+          </div>
+
+          <div class="top-right">
+            <span class="status status-done">
+              <span class="status-dot"></span>
+              <span class="status-text"> Выполнено </span>
+            </span>
+            <span class="completed-time">Завершено: 13.05.2025 · 16:42</span>
+          </div>
+        </div>
+
+        <!-- Средняя часть -->
+        <div class="card-middle">
+          <div class="middle-head">
+            <h2 class="ticket-title">
+              Не открывается корпоративная почта после обновления Windows
+            </h2>
+            <span class="urgency">Срочно</span>
+          </div>
+
+          <p class="ticket-description">
+            При запуске Outlook появляется ошибка «Не удаётся подключиться к
+            серверу». Проблема воспроизводится с 09:00 на рабочем месте в
+            кабинете 305. Перезагрузка ПК и переподключение к корпоративной сети
+            результата не дали. Требуется срочная помощь, так как сотрудник не
+            может обрабатывать входящие обращения.
+          </p>
+
+          <div class="photos">
+            <div class="photo-placeholder">
+              <img
+                class="photo-icon"
+                src="./assets/images/image-icon.svg"
+                alt="image icon"
+              />
+              <span class="photo-caption">Фото 1</span>
+            </div>
+            <div class="photo-placeholder">
+              <img
+                class="photo-icon"
+                src="./assets/images/image-icon.svg"
+                alt="image icon"
+              />
+              <span class="photo-caption">Фото 2</span>
+            </div>
+            <div class="photo-placeholder">
+              <img
+                class="photo-icon"
+                src="./assets/images/image-icon.svg"
+                alt="image icon"
+              />
+              <span class="photo-caption">Фото 3</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Нижняя часть -->
+        <div class="card-bottom">
+          <div class="contact-item">
+            <span class="contact-label">Исполнитель</span>
+            <span class="contact-value">Петров А. С.</span>
+            <span class="contact-sub">Отдел технической поддержки</span>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">Заказчик</span>
+            <span class="contact-value">Иванов И. И.</span>
+            <span class="contact-sub">Бухгалтерия</span>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">Кабинет</span>
+            <span class="contact-value">305</span>
+            <span class="contact-sub">2 этаж, корпус А</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  width: 100vw;
+  min-height: 100vh;
+
+  background-color: #b6bfd5;
+  background-image: url(../assets/images/arena-50.png);
+  background-size: contain;
+  background-position: bottom;
+  background-repeat: no-repeat;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+a:hover {
+  color: #096fab;
+}
+
+button {
+  padding: 8px 18px;
+
+  border-radius: 6px;
+  border: 2px solid #096fab;
+
+  background-color: #fff;
+}
+
+.active-button {
+  background-color: #096fab;
+  color: #fff;
+}
+
+button:hover {
+  cursor: pointer;
+
+  background-color: #096fabb5;
+  color: #fff;
+}
+
+select:hover {
+  cursor: pointer;
+}
